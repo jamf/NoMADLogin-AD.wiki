@@ -51,7 +51,7 @@ This was broken before and is now fixed.
 * The Demobilize mechanism will work with mobile accounts from other services than just Apple's AD plugin.
 * The Demobilze and Notify mechanisms can be used without the NoMAD Login login window UI.
 
-Please file any issues, or requested features, in the [project issue tracker](https://gitlab.com/orchardandgrove-oss/NoMADLogin-AD/issues).
+Please file any issues, or requested features, in the [project issue tracker](https://github.com/jamf/NoMADLogin-AD/issues).
 
 ## How to get started
 Getting started with NoLoAD is easy, but currently it takes a few steps.  It's also easy to revert to the Apple login window in case you run in to any issues.
@@ -64,14 +64,14 @@ Installing is easy!
 2. Install the package. This will automatically update your authorization database using the `authchanger` tool included in the package.
 
 ### Building from source:
-Take a look in our Wiki to see how to [get started with Carthage and Xcode](https://gitlab.com/orchardandgrove-oss/NoMADLogin-AD/wikis/Development/Building-From-Source).
+Take a look in our Wiki to see how to [get started with Carthage and Xcode](https://github.com/jamf/NoMADLogin-AD/wikis/Development/Building-From-Source).
 
 ## Using NoLoAD
 Using NoMAD Login AD is easy. Just enter your AD username and password in `username@domain` format and your password. If the domain is visible on the network, NoMAD Login AD will discover the domain details and then authenticate your account. Once that is done it will create a local account that matches the AD one and complete the login. You can then use NoMAD as you normally would from the menu bar to keep the accounts synchronized.
 
 Since the created account is a local one, you won't suffer any network delays when logging in or unlocking your Mac. From the login window, NoLoAD will simply defer to the regular local login process for any local accounts. At this point you could even just go back to the Apple Loginwindow, but where is the fun in that?
 
-Enticing you to stay now is the ability to customize the login experience with your own logos and background images. More info, and a gallery of options, can be found in the [wiki](https://gitlab.com/orchardandgrove-oss/NoMADLogin-AD/wikis/home).
+Enticing you to stay now is the ability to customize the login experience with your own logos and background images. More info, and a gallery of options, can be found in the [wiki](https://github.com/jamf/NoMADLogin-AD/wikis/home).
 
 ## I want to get off this crazy ride!
 When you decide that you've had enough it's easy to go back to the standard login window.
