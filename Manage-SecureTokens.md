@@ -10,7 +10,7 @@ When the device is logged into for the first time and there are no current Secur
 
 Once this service account is created it will give itself a SecureToken using the [sysadminctl binary](https://github.com/jamf/NoMADLogin-AD/-/blob/develop/Mechs/CreateUser.swift#L630-641).
 
-An important note about this is that if you see failures with the initial creation of the SecureToken service account please check the system using [post login debug logging](https://github.com/jamf/NoMADLogin-AD/-/wikis/Support/Debug-Logging#gathering-logs-post-login). 99% of the time this is caused by a user or local admin account already having the initial SecureToken. 
+An important note about this is that if you see failures with the initial creation of the SecureToken service account please check the system using [post login debug logging](https://github.com/jamf/NoMADLogin-AD/-/wiki/Debug-Logging#gathering-logs-post-login). 99% of the time this is caused by a user or local admin account already having the initial SecureToken. 
 
 ## Service Account Pre-Creation
 If you're in an environment where you need a local administrator account created on the machine then you'll want to pre-create it on the machine using [pycreateuserpkg](https://github.com/gregneagle/pycreateuserpkg). I specifically call this out because this creation method will not trigger the account to take the initial token.
